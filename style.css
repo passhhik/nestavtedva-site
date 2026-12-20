@@ -19,10 +19,27 @@ p{color:var(--gray);text-wrap:pretty}
 h3{font-size:clamp(21px,1.667vw,26px);font-weight:500;line-height:1.29;color:#060606;text-wrap:pretty}
 .title{font-size:clamp(36px,3.333vw,53px);line-height:1;display:grid;place-items:center}
 .title img{height:.8em;width:auto;margin:-.05em 0;max-width:100%}
+/* The SVG displays the same heading in the school's lettering. */
+.title-text{
+  position:absolute;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip-path:inset(50%);
+  white-space:nowrap;
+}
+.guide-link{
+  display:inline-block;
+  padding:12px 0;
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.focus-copy .guide-link{font-size:inherit;line-height:1.35;margin-top:8px}
+.teacher-link{font:inherit;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .hero,.tile,footer,.examples article{background:var(--mist)}
 .hero{position:relative;text-align:center;height:clamp(648px,56.25vw,892px);display:grid;place-items:center}
 header{position:absolute;inset:33px 0 auto;z-index:10;display:flex;align-items:center;justify-content:space-between}
-.brand img{width:152px}
+.brand img{width:152px;height:auto}
 nav{display:flex;position:absolute;left:50%;transform:translateX(-50%);align-items:center;gap:clamp(25px,3.2vw,52px);white-space:nowrap;color:#535359}
 nav a{padding:10px 0;transition:color .18s}nav a:first-child{color:var(--ink)}
 .toggle{display:none}
@@ -85,7 +102,7 @@ nav a{padding:10px 0;transition:color .18s}nav a:first-child{color:var(--ink)}
 .walk li p{margin-top:12px;line-height:1.4}
 .phone{position:absolute;width:min(402px,32vw);aspect-ratio:402/874;left:50%;top:87px;transform:translateX(-50%);color:#101010;container-type:inline-size;font:400 17px/1.21 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
 .screen{position:absolute;inset:0;overflow:hidden;border-radius:14cqw;background:radial-gradient(ellipse at 2% 5%,#e0e3ab,transparent 58%),radial-gradient(ellipse at 100% 100%,#e1dfad,transparent 52%),#9abd9c}
-.screen:before{content:'';position:absolute;inset:0;background:url(assets/pattern.svg) center/cover;opacity:.5}
+.pattern{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
 .status,.chatbar{position:relative;display:flex;align-items:center;justify-content:space-between;background:#ffffff45;backdrop-filter:blur(16px);font-size:4.2cqw;font-weight:600}
 .status{height:14cqw;padding:2cqw 8.6cqw 0 13cqw}
 .status div{display:flex;align-items:center;gap:1.6cqw}

@@ -15,6 +15,7 @@
   const path = location.pathname.replace(/\/index\.html$/, '/');
   const page = pages.get(path);
   if (location.protocol !== 'https:' || !site || !page) return;
+  const documents = page === 'home' ? 'legal/' : '../../legal/';
 
   // Closed lists keep invite codes, names, answers and arbitrary URL fields out of analytics.
   const campaigns = new Map([
@@ -63,7 +64,9 @@
     </div>
     <div id="ns-info" hidden>Яндекс получает данные о браузере, устройстве, источнике визита и действиях на сайте, использует cookie и обрабатывает IP-адрес. Запись экрана выключена. Выбор можно изменить внизу страницы.
       <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика Яндекса</a>
+      <a href="${documents}cookies.html">Cookies на сайте</a>
     </div>
+    <p class="ns-consent"><a href="${documents}analytics-consent.html">Текст согласия на аналитику</a></p>
     <div class="ns-choices">
       <button type="button" value="no">Без аналитики</button>
       <button type="button" value="yes">Разрешить</button>

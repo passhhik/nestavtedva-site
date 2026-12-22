@@ -43,3 +43,13 @@ main > .ns-privacy-settings {display: block; color: #505055; margin: 24px auto 0
   #ns-privacy {padding: 14px 14px 12px; font-size: 14px; bottom: max(10px, env(safe-area-inset-bottom))}
   .ns-choices {margin-top: 10px}
 }
+
+#ns-privacy .ns-consent {
+  margin: 8px 0 0;
+  color: inherit;
+}
+#ns-privacy .ns-consent a {
+  font-weight: 400;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

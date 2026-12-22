@@ -64,7 +64,7 @@
     </div>
     <div id="ns-info" hidden>Яндекс получает данные о браузере, устройстве, источнике визита и действиях на сайте, использует cookie и обрабатывает IP-адрес. Запись экрана выключена. Выбор можно изменить внизу страницы.
       <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика Яндекса</a>
-      <a href="${documents}cookies.html">Cookies на сайте</a>
+      <a href="${documents}privacy.html#cookies">Cookies на сайте</a>
     </div>
     <p class="ns-consent"><a href="${documents}analytics-consent.html">Текст согласия на аналитику</a></p>
     <div class="ns-choices">

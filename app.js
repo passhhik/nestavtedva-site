@@ -1,5 +1,5 @@
 const $ = s => document.querySelector(s);
-const toggle = $('.toggle'), menu = $('#menu'), modal = $('#modal'), film = $('video');
+const toggle = $('.toggle'), menu = $('#menu'), modal = $('#modal'), film = $('#modal video');
 function setMenu(open) {
   toggle.setAttribute('aria-expanded', String(open));
   toggle.setAttribute('aria-label',open ? 'Закрыть меню' : 'Открыть меню');

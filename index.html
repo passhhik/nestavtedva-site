@@ -43,14 +43,16 @@
     ]
   }
   </script>
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="theme-color" content="#131313">
   <link rel="icon" type="image/svg+xml" href="assets/peace.svg">
   <link rel="preload" href="assets/ibm-plex-sans-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="night.css">
+  <script defer src="night.js"></script>
   <script defer src="links.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=2358"></script>
   <script defer src="corners.js"></script>
   <script defer src="assets/how-it-works-v4-1.js"></script>
   <link rel="stylesheet" href="analytics.css">
@@ -60,8 +62,13 @@
 <a class="skip" href="#about">К содержанию</a>
 <main>
 <section class="hero" id="home">
+  <div class="night-media" aria-hidden="true">
+    <img src="assets/night.webp" alt="" width="1120" height="630" fetchpriority="high">
+    <video muted loop playsinline preload="none" data-src="assets/night.mp4"></video>
+    <div class="night-msg"><span>За что сняли балл?<time>23:58</time></span><span>Нужен пример из жизни<time>23:58</time></span></div>
+  </div>
   <header class="wrap">
-    <a class="brand" href="#home" aria-label="Не ставьте 2! В начало"><img src="assets/brand.svg" width="152" height="75" alt="Не ставьте 2!"></a>
+    <a class="brand" href="#home" aria-label="Не ставьте 2! В начало"><img src="assets/logo-night.svg" width="152" height="75" alt="Не ставьте 2!"></a>
     <nav id="menu" aria-label="Основное меню">
       <a href="#about">О школе</a>
       <a href="#tutor">ИИ‑репетитор</a>
@@ -71,12 +78,12 @@
     <a class="btn" href="https://t.me/NeStavteDvaBot" data-link="telegram">Открыть бота</a>
     <button class="toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><i></i><i></i></button>
   </header>
-  <div class="intro">
+  <div class="intro wrap">
     <h1 class="title">
       <span class="title-text">Онлайн-школа подготовки к ЕГЭ</span>
-      <img src="assets/title-hero.svg" width="8230" height="1800" fetchpriority="high" alt="">
+      <img src="assets/title-night.svg" width="8230" height="1800" fetchpriority="high" alt="">
     </h1>
-    <p>Проверь свой ответ на задание второй части ЕГЭ по обществознанию.<br class="desk"> ИИ‑репетитор в Telegram подскажет, что стоит уточнить.</p>
+    <p>Начинаем с обществознания. Отправь ответ на задание второй части ЕГЭ и узнай, где ты можешь потерять баллы.</p>
     <a class="btn" href="#launch">Попробовать бота</a>
   </div>
 </section>
